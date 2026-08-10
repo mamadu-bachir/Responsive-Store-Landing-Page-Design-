@@ -1,0 +1,140 @@
+/* ===== SONNY VIBE STYLE ===== */
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #000;
+}
+
+.logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  letter-spacing: 3px;
+}
+
+.section-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 3rem;
+  letter-spacing: 4px;
+}
+
+/* HERO */
+.hero-sonny {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: url('images/https___fr.hypebeast.com_files_2019_10_bordeaux-boutique-mode-sneakers-selection-liste-1.avif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+.hero-content {
+  color: #fff;
+  text-align: center;
+  padding: 30px;
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 15px;
+}
+.hero-sonny h1 {
+  font-size: 60px;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.9);  
+margin-bottom: 15px;
+}
+.hero-sonny p {
+  font-size: 22px;
+  font-weight: 500;
+  color:white;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+  margin-bottom: 25px;
+}
+.hero-sonny a {
+  display: inline-block;
+  padding: 14px 30px;
+  color: white;
+  background:rgba(0, 0, 0, 0.6);
+  border: 2px solid white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.hero-sonny a:hover {
+background: #fff;
+color: #111;
+text-shadow: none;
+}
+
+/* PRODUITS */
+.product-card {
+  transition: 0.3s ease;
+}
+.product-card:hover {
+  transform: translateY(-5px);
+}
+.product-card img {
+  height: 300px;
+  object-fit: cover; /* pour pas déformer les images */
+}
+
+.price {
+  color: #facc15; /* jaune vibe */
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.btn-outline-light:hover {
+  background-color: #facc15;
+  color: #000;
+  border-color: #facc15;
+}
+
+/* FOOTER */
+.footer-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  letter-spacing: 3px;
+}
+.footer-link {
+  color: #aaa;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+.footer-link:hover {
+  color: #facc15;
+  padding-left: 5px;
+}
+.social-link {
+  color: #fff;
+  border: 1px solid #facc15;
+  padding: 8px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  margin-right: 10px;
+  display: inline-block;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+.social-link:hover {
+  background-color: #facc15;
+  color: #000;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero-sonny h1 {
+    font-size: 3.5rem;
+    height: 60vh;
+  }
+  .product-card img {
+    height: 220px;
+  }
+}
+img {
+  width: 100%;
+  height: 250px;
+}
